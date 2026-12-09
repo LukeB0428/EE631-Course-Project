@@ -1,0 +1,53 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "load_seconds": 0.005707364000045345,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "torch": "2.14.1+cpu"
+  },
+  "source_manifest": {
+    "paper": "Shape-Space Graphs: Fast and Collision-Free Path Planning for Soft Robots; supplied arXiv:2510.03547v2, 14 Jan 2026",
+    "upstream_repository": "https://github.com/cayobro/shape-space-graphs",
+    "observed_upstream_HEAD": "2901f5f045db43641e62a7663104a318b5242ffc",
+    "source": "Local user-supplied files are authoritative; source files preserved byte-for-byte",
+    "paper_pdf_sha256": "f93b738c34ba7a88185fb2d215548f494154bca647662e91731dd84e0b2f4897",
+    "files": {
+      "author/README.md": "62c91179406b161a87d27ff7b1112d98740b5d6c32329f5555c938c6d4da8c13",
+      "author/main.py": "743eb90b192bdb1785ac7b4a6f0fd313852a9d099522e04ea2d81d29f7449891",
+      "author/src/edge_utils.py": "60e25b24e8178e8fcf52ae599ef0f3d03525462390afdbf4a1bc864d00e8bc14",
+      "author/src/graph_utils.py": "d2605a73f27fcc9727c6c1ef3eedff0dc35735dd762853374e797b319a798464",
+      "author/src/sdf_utils.py": "90655b78eb9296d5cf9fb8bf76238c30b5ef48605864ed1e06c50611cd23d163",
+      "author/src/plotting_utils.py": "8a6d3d770ca59ee7a15fd71ce9cb3357f0516a1d9966fe144731f0badaa42e90",
+      "author/toy-data/shapes.pickle": "0a0460c2fefc4aa3980d171ebfb0262363d117280d3b7ab0441e318d442f295e",
+      "author/toy-data/activations.pickle": "f564154d0273c2dd36db064dc5c0b4bb6733a421191c5d9b1312c4bd1da852da",
+      "author/data-generation/active-filament-trunk.jl": "57d23faf9b12bfecffbe58bf021293e9c6ef12402c6b515fdce7cd3a5f582683",
+      "author/img/Abstract.png": "1c4b0305a14b51cb49174af40e0ae1f1537e21920b711ae73854d618d3db0e59",
+      "author/.gitignore": "48b33f9f89ef24f8a66f461ea9278e7ecf21b4660c26088989d231e53c578724",
+      "lab_support.py": "a8955cd2a09305504c8cb84cd8c2f010df26177344d2b0868a9b1cd2e946369d",
+      "references/figure_1.png": "3bdea9068809012d2ea4f339da6027f60f21d2012c95e9bdddd4c416f662afe9",
+      "references/figure_2.png": "ffbaa36884ce8c756b382977ad5c937e032aec51ffb738e3b7d512a8e389a6ca",
+      "references/figure_3.png": "9b39760a81f4929d547438be3a70d19801a6ac3d7954314484cdd7438c72ac8c",
+      "references/figure_4.png": "c2bfef219703ad7facd25774968e7d8eadac96f95b8237ca8889d946606859ca"
+    },
+    "verified_upstream_comparison": {
+      "commit": "2901f5f045db43641e62a7663104a318b5242ffc",
+      "matches_local": {
+        "README.md": true,
+        "main.py": true,
+        "src/edge_utils.py": true,
+        "src/graph_utils.py": true,
+        "src/sdf_utils.py": true,
+        "src/plotting_utils.py": true,
+        "toy-data/shapes.pickle": true,
+        "toy-data/activations.pickle": true,
+        "data-generation/active-filament-trunk.jl": true
+      }
+    }
+  },
+  "scope": "Toy reproduction of supplied arXiv v2 baseline; not full-paper replication"
+}

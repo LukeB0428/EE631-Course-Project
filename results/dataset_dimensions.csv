@@ -1,0 +1,6 @@
+array,dimensions,units
+stored shapes,"(1001, 100, 3)",m
+stored activations,"(1001, 3)",dimensionless
+loaded shapes,"(1002, 100, 3)",m
+flattened shapes,"(1002, 300)",m
+loaded activations,"(1002, 3)",dimensionless

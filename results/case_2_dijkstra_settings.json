@@ -1,0 +1,48 @@
+{
+  "k": 20,
+  "weights": [
+    1,
+    1,
+    1
+  ],
+  "box_center_m": [
+    -0.02,
+    0.002,
+    0.059
+  ],
+  "box_half_sizes_m": [
+    0.015,
+    0.01,
+    0.015
+  ],
+  "radius_and_margin_m": 0.0045,
+  "sweep_t": [
+    0.0,
+    0.05,
+    0.1,
+    0.15000000000000002,
+    0.2,
+    0.25,
+    0.30000000000000004,
+    0.35000000000000003,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6000000000000001,
+    0.65,
+    0.7000000000000001,
+    0.75,
+    0.8,
+    0.8500000000000001,
+    0.9,
+    0.9500000000000001,
+    1.0
+  ],
+  "clearance_threshold_m": 0.005,
+  "student_id": "22504436",
+  "start": 813,
+  "goal": 331,
+  "lambda": 1.0,
+  "explored_definition": "Number of non-stale queue pops, including goal; no-path search counts all settled nodes"
+}

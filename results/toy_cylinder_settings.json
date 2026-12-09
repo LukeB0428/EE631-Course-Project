@@ -1,0 +1,40 @@
+{
+  "provenance": "Instructor-defined teaching analogue, not published geometry",
+  "obstacles": [
+    {
+      "type": "cylinder",
+      "center": [
+        -0.022,
+        -0.015,
+        0.045
+      ],
+      "radius": 0.002,
+      "height": 0.09
+    },
+    {
+      "type": "cylinder",
+      "center": [
+        0.022,
+        0.015,
+        0.045
+      ],
+      "radius": 0.002,
+      "height": 0.09
+    }
+  ],
+  "waypoints": [
+    1000,
+    3,
+    66,
+    5,
+    1000
+  ],
+  "margin_m": 0.0,
+  "sweep_t": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "k": 20,
+  "build_seconds": 10.513588909000077
+}

@@ -1,0 +1,35 @@
+{
+  "route_ids": [
+    813,
+    893,
+    196,
+    510,
+    306,
+    187,
+    789,
+    677,
+    331
+  ],
+  "search_samples_ms": [
+    18.186112000080357,
+    16.90262099998563,
+    15.62434699997084,
+    15.452714999923955,
+    19.782966999969176
+  ],
+  "metrics": {
+    "method": "A*",
+    "lambda": 0.0,
+    "success": true,
+    "route nodes": 9,
+    "tip length (m)": 0.12669827017353888,
+    "quadratic effort": 13.861916796762802,
+    "activation TV": 2.700761884475762,
+    "RMS shape length (m)": 0.06668098978885416,
+    "route cost": 13.325013699839413,
+    "explored nodes": 394,
+    "smallest checked gap (mm)": 4.355046613047346,
+    "median search (ms)": 16.90262099998563,
+    "graph build (s)": 5.356425422000029
+  }
+}

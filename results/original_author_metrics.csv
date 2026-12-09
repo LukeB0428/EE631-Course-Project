@@ -1,0 +1,2 @@
+setting,success,route nodes,tip length (m),quadratic effort,activation TV,RMS shape length (m),route cost,median search (ms),graph build (s)
+"author main.py (1,1,1)",True,17,0.274739874017406,19.6169902306881,5.46044135712616,0.138694901691955,25.2161264895063,7.26370999996107,5.57958796700007

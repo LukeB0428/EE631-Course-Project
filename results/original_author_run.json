@@ -1,0 +1,63 @@
+{
+  "waypoint_ids": [
+    1000,
+    1,
+    1000
+  ],
+  "route_ids": [
+    1000,
+    912,
+    566,
+    964,
+    14,
+    108,
+    171,
+    951,
+    1,
+    951,
+    171,
+    108,
+    14,
+    964,
+    566,
+    912,
+    1000
+  ],
+  "boundaries": [
+    0,
+    8,
+    16
+  ],
+  "search_samples_ms": [
+    10.900753999976587,
+    10.313016999930369,
+    7.2637099999610655,
+    6.929774000013822,
+    6.93912300005195
+  ],
+  "box_center_m": [
+    -0.02,
+    0.0,
+    0.06
+  ],
+  "box_half_sizes_m": [
+    0.015,
+    0.01,
+    0.015
+  ],
+  "margin_m": 0.0,
+  "sweep_t": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "k": 20,
+  "weights": [
+    1,
+    1,
+    1
+  ],
+  "graph_build_s": 5.579587967000066,
+  "data_path_fix": "Explicit toy-data path bound to get_data at runtime; author source unchanged",
+  "note": "Saved straight ID1000 equals appended1001; author's argmin resolves both to1000."
+}
